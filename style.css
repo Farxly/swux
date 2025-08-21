@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1c1b29;
+  font-family: Arial, sans-serif;
+  color: white;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background: #444;
+  color: white;
+}
+
+#noBtn:hover {
+  background: #666;
+}
+
+#yesBtn:hover {
+  background: #ff1f4d;
+}
+
+/* Tampilan thank you */
+.thankyou {
+  display: none;
+  text-align: center;
+}
+
+.thankyou h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.thankyou p {
+  font-size: 1.2em;
+  color: #ddd;
+}
+
+/* Jantung */
+.heart {
+  font-size: 5em;
+  animation: heartbeat 1s infinite;
+  margin-bottom: 15px;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+/* Bunga jatuh */
+.flower {
+  position: absolute;
+  top: -50px;
+  font-size: 24px;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
